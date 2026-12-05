@@ -1,0 +1,30 @@
+{
+  "name": "pay-personal",
+  "displayName": "Pay Personal — VietQR & Sổ Thu Chi",
+  "version": "1.0.0",
+  "description": "Trợ lý AI quản lý Pay Personal qua MCP (OAuth 2.1 + MCP Apps): đối soát doanh thu, tạo mã VietQR & link thu tiền chi tiết món, chuẩn hoá API bảng giá và tuỳ biến 10 mẫu hoá đơn.",
+  "icon": "./assets/logo.svg",
+  "logo": "./assets/logo.svg",
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/",
+  "suggestedPrompts": [
+    "Tổng hợp doanh thu hôm nay và kiểm tra giao dịch gần nhất",
+    "Tạo mã VietQR 150.000đ cho đơn DH1024",
+    "Tạo link thanh toán có chi tiết món và kiểm tra tiền về",
+    "Kiểm tra catalog_api_url và cấu hình mẫu hoá đơn cho cửa hàng"
+  ],
+  "category": [
+    "Finance",
+    "Payments"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "pay-personal",
+    "vietqr",
+    "sepay",
+    "reconciliation",
+    "pos",
+    "mcp",
+    "mcp-apps"
+  ]
+}

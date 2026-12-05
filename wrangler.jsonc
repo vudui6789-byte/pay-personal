@@ -1,0 +1,57 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pay-personal",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2026-04-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "placement": {
+    "mode": "smart"
+  },
+  "ai": {
+    "binding": "AI"
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "REALTIME_HUB",
+        "class_name": "RealtimeHub"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["RealtimeHub"]
+    }
+  ],
+  "assets": {
+    "directory": "./dist/client",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*", "/userapi/*", "/mcp", "/mcp/*", "/.well-known/*", "/oauth/*", "/openapi.json", "/img", "/qr.png"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "pay-personal-db",
+      "migrations_dir": "./migrations","database_id": "86c7f16b-dab9-447b-a6af-3bafd53b0d5e"
+    }
+  ],
+  "triggers": {
+    "crons": ["*/2 * * * *"]
+  },
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "invocation_logs": true
+    },
+    "traces": {
+      "enabled": true
+    }
+  },
+  "vars": {
+    "APP_TITLE": "Pay Personal",
+    "ALLOW_LOCAL_WEBHOOKS": "false"
+  }
+}

@@ -1,0 +1,8 @@
+# Mật khẩu đăng nhập trang quản trị React Admin UI (BẮT BUỘC đổi trước khi dùng thật)
+ADMIN_PASSWORD=replace-with-strong-admin-password
+# Khoá bí mật ký session cookie (tuỳ chọn - nên đặt chuỗi ngẫu nhiên >= 32 ký tự)
+SESSION_SECRET=
+# Khoá API mặc định ban đầu cho cổng nhận Webhook (có thể xoay khoá trực tiếp trên trang Cài đặt)
+INGEST_SECRET=pp_live_replace_with_random_key
+# Cho phép gửi webhook tới localhost khi kiểm thử ở máy cá nhân (đặt false ở production)
+ALLOW_LOCAL_WEBHOOKS=true

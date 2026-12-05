@@ -1,0 +1,41 @@
+{
+  "name": "pay-personal",
+  "version": "1.0.0",
+  "description": "Pay Personal AI Plugin: VietQR checkout cards, itemized payment links, bank transfer reconciliation, catalog API mapping, and 10 receipt templates via OAuth 2.1 MCP & interactive MCP Apps widgets.",
+  "author": {
+    "name": "Pay Personal",
+    "url": "https://pay-personal.workers.dev"
+  },
+  "license": "MIT",
+  "keywords": [
+    "vietqr",
+    "payments",
+    "reconciliation",
+    "sepay",
+    "cloudflare-workers",
+    "mcp-apps"
+  ],
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Pay Personal — VietQR & Sổ Thu Chi",
+    "shortDescription": "Đối soát chuyển khoản, tạo VietQR, link thu tiền & tuỳ biến mẫu hoá đơn ngay trong khung chat.",
+    "longDescription": "Kết nối trực tiếp tới hệ thống Pay Personal bằng OAuth 2.1 + PKCE để xem báo cáo dòng tiền 7 ngày, tạo mã VietQR và link thu tiền có chi tiết món, chuẩn hoá API bảng giá sản phẩm và cấu hình 10 mẫu hoá đơn kèm widget tương tác.",
+    "developerName": "Pay Personal",
+    "category": "Finance & Payments",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://pay-personal.workers.dev",
+    "defaultPrompt": [
+      "Tổng hợp doanh thu hôm nay và kiểm tra các giao dịch chuyển khoản mới nhất",
+      "Tạo mã VietQR 150.000đ cho đơn DH1024 với mẫu Standee Quầy",
+      "Tạo link thu tiền cho 2 Cà phê sữa đá (29k) và 1 Bánh sừng bò (32k), giảm 5k",
+      "Xem trước và cấu hình mẫu hoá đơn phù hợp cho quán cà phê"
+    ],
+    "brandColor": "#059669",
+    "logo": "./assets/logo.svg"
+  }
+}

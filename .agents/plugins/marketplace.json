@@ -1,0 +1,25 @@
+{
+  "name": "pay-personal-marketplace",
+  "interface": {
+    "displayName": "Pay Personal — VietQR & Sổ Thu Chi"
+  },
+  "plugins": [
+    {
+      "name": "pay-personal",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pay-personal"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Finance & Payments",
+      "interface": {
+        "displayName": "Pay Personal — VietQR & Sổ Thu Chi",
+        "shortDescription": "Trợ lý AI quản lý VietQR, link thu tiền, đối soát doanh thu, bảng giá & 10 mẫu hoá đơn qua MCP.",
+        "icon": "./plugins/pay-personal/assets/logo.svg"
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="Pay Personal Logo">
+  <rect width="128" height="128" rx="28" fill="#0b1426" />
+  <rect x="6" y="6" width="116" height="116" rx="22" stroke="#1e293b" stroke-width="2" />
+
+  <!-- VietQR corner finder marks -->
+  <path d="M28 46V32C28 29.7909 29.7909 28 32 28H46" stroke="#94a3b8" stroke-width="5" stroke-linecap="round" />
+  <path d="M82 28H96C98.2091 28 100 29.7909 100 32V46" stroke="#94a3b8" stroke-width="5" stroke-linecap="round" />
+  <path d="M28 82V96C28 98.2091 29.7909 100 32 100H46" stroke="#94a3b8" stroke-width="5" stroke-linecap="round" />
+  <path d="M100 82V96C100 98.2091 98.2091 100 96 100H82" stroke="#94a3b8" stroke-width="5" stroke-linecap="round" />
+
+  <!-- QR modules -->
+  <rect x="38" y="38" width="16" height="16" rx="4" fill="#f8fafc" />
+  <rect x="74" y="38" width="16" height="16" rx="4" fill="#f8fafc" />
+  <rect x="38" y="74" width="16" height="16" rx="4" fill="#f8fafc" />
+  <rect x="60" y="38" width="8" height="8" rx="2" fill="#38bdf8" />
+  <rect x="38" y="60" width="8" height="8" rx="2" fill="#38bdf8" />
+
+  <!-- Emerald clearing badge & checkmark -->
+  <circle cx="76" cy="76" r="22" fill="#059669" />
+  <circle cx="76" cy="76" r="22" stroke="#0b1426" stroke-width="4" />
+  <path d="M66.5 76.5L73 83L86 69" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

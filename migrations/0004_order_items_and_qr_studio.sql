@@ -1,0 +1,2 @@
+ALTER TABLE payment_links ADD COLUMN discount INTEGER NOT NULL DEFAULT 0;
+ALTER TABLE payment_links ADD COLUMN items_json TEXT NOT NULL DEFAULT '[]';

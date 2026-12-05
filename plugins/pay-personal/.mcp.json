@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pay-personal": {
+      "type": "http",
+      "url": "https://pay-personal.workers.dev/mcp"
+    }
+  }
+}

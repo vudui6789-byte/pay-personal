@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Build & runtime outputs
+dist/
+coverage/
+output/
+.wrangler/
+
+# Local secrets & environment variables
+.dev.vars
+.env
+.env.*
+!.dev.vars.example
+!.env.example
+
+# Logs & OS artifacts
+*.log
+.DS_Store
+Thumbs.db

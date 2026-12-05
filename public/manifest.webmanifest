@@ -1,0 +1,72 @@
+{
+  "id": "/",
+  "name": "Pay Personal — Sổ thu chi & Báo đơn tự động",
+  "short_name": "Pay Personal",
+  "description": "Sổ thu chi chuyển khoản tự động, màn hình VietQR tại quầy, loa đọc tiền về tiếng Việt, link thu tiền và in hoá đơn K58/K80/A5.",
+  "start_url": "/#dashboard",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#0b1426",
+  "theme_color": "#0b1426",
+  "lang": "vi",
+  "dir": "ltr",
+  "categories": ["business", "finance", "productivity"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Màn hình QR tại quầy",
+      "short_name": "QR Quầy",
+      "description": "Mở màn hình VietQR cỡ lớn cho khách quét thanh toán",
+      "url": "/#qrdisplay",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Loa đọc tiền về",
+      "short_name": "Đọc tiền",
+      "description": "Bật loa đọc số tiền chuyển khoản về theo thời gian thực",
+      "url": "/#voice",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "In hoá đơn & Phiếu thu",
+      "short_name": "In hoá đơn",
+      "description": "Tạo và in hoá đơn nhiệt K58/K80/A5 kèm mã VietQR",
+      "url": "/#billing",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Link thu tiền",
+      "short_name": "Link thu",
+      "description": "Tạo link thu tiền cho khách & tự đối chiếu đủ/thiếu",
+      "url": "/#orders",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

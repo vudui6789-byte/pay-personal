@@ -1,0 +1,22 @@
+From: Cake by VPBank <no-reply@cake.vn>
+To: user@example.com
+Subject: [CAKE] Thông báo giao dịch thành công
+Date: Mon, 31 Aug 2026 23:15:51 +0700
+Message-ID: <cake-sample-001@cake.vn>
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<!doctype html>
+<html>
+  <body>
+    <p>CAKE by VPBank thông báo giao dịch thành công:</p>
+    <table>
+      <tr><td>Tài khoản nhận</td><td>0901234567 - Tài khoản thanh toán</td></tr>
+      <tr><td>Tên người chuyển</td><td>NGUYEN VAN A</td></tr>
+      <tr><td>Mã giao dịch</td><td>490700001</td></tr>
+      <tr><td>Ngày giờ giao dịch</td><td>31/08/2026, 23:15:51</td></tr>
+      <tr><td>Số tiền</td><td>+5.000 đ</td></tr>
+      <tr><td>Nội dung giao dịch</td><td>Chuyen khoan ca nhan</td></tr>
+    </table>
+  </body>
+</html>

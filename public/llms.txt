@@ -1,0 +1,17 @@
+# Pay Personal
+
+> Sổ thu chi chuyển khoản ngân hàng tự động, màn hình VietQR tại quầy, loa đọc tiền về tiếng Việt, in hoá đơn và trợ lý AI riêng tư cho cửa hàng và cá nhân.
+
+## Chức năng chính
+
+- **Ghi sổ thu chi tự động**: Nhận thông báo biến động số dư từ Phím tắt iPhone, Android MacroDroid hoặc Email ngân hàng; tự tách số tiền, mã đơn hàng, người chuyển và số dư cuối.
+- **Link thu tiền & Kiểm tra đơn (`/pay/:slug`)**: Tạo đường dẫn thanh toán kèm mã VietQR chuẩn NAPAS 24/7; tự động nhận biết chuyển đủ, thiếu (tạo mã QR bù phần còn thiếu) hoặc chuyển dư.
+- **Màn hình QR tại quầy & Loa đọc tiền về**: Hiển thị mã VietQR cỡ lớn toàn màn hình, phát chuông báo và đọc số tiền bằng giọng tiếng Việt ngay khi khách chuyển khoản thành công.
+- **Cổng thu ngân riêng (`/staff/:token`)**: Chia sẻ màn hình chỉ xem tiền vào và phát loa báo tại quầy cho nhân viên, ẩn số dư tài khoản gốc và các khoản chi cá nhân.
+- **In hoá đơn K58 / K80 / A5**: In phiếu xác nhận thanh toán hoặc tạo hoá đơn tính tiền kèm mã VietQR ở chân phiếu.
+- **Báo đơn tự động**: Gửi thông báo tức thì qua Telegram hoặc sang Website bán hàng WordPress / Google Sheets / Discord / Lark.
+- **Trợ lý AI (`/mcp`)**: Cổng kết nối chuẩn Model Context Protocol cho phép AI tra cứu giao dịch, kiểm tra đơn, tạo mã VietQR và tạo link thu tiền.
+
+## Quyền truy cập & Riêng tư
+
+- `/api/`, `/userapi/`, `/mcp`, `/pay/`, và `/staff/` là các đường dẫn vận hành riêng tư hoặc theo từng đơn hàng và được chặn khỏi trình thu thập công khai trong `robots.txt`.

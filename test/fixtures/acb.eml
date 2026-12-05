@@ -1,0 +1,20 @@
+From: ACB Mail Alert <mailalert@acb.com.vn>
+To: user@example.com
+Subject: ACB - Dich vu bao so du tu dong
+Date: Wed, 16 Sep 2026 20:50:34 +0700
+Message-ID: <acb-sample-001@acb.com.vn>
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<!doctype html>
+<html>
+  <body>
+    <p>Kính gửi Quý khách hàng,</p>
+    <p>ACB trân trọng thông báo tài khoản 10203040 của Quý khách đã thay đổi số dư như sau:</p>
+    <table>
+      <tr><td>Số dư mới</td><td>50,000.00 VND</td></tr>
+      <tr><td>Giao dịch mới nhất</td><td>Ghi có +10,000.00 VND</td></tr>
+      <tr><td>Nội dung giao dịch</td><td>TRAN THI B CHUYEN TIEN GD 6259TESTREF00001 160926-20:50:34</td></tr>
+    </table>
+  </body>
+</html>
